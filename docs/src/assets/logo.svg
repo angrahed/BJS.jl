@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">BJS.jl</title>
+  <desc id="desc">A panel of four units (rows) over four periods (columns). Treatment starts at a different period in three of the units, so the treated cells form a staircase. An untreated cell is a blue dot: an observed untreated outcome. A treated cell has a pale core, the untreated outcome that is imputed, inside a ring that is the treatment effect and widens with the periods since treatment.</desc>
+
+  <!-- Untreated observations: the sample the model of untreated outcomes is fitted on. -->
+  <g fill="#4063D8">
+    <circle cx="53" cy="53" r="26"/><circle cx="177" cy="53" r="26"/><circle cx="301" cy="53" r="26"/><circle cx="425" cy="53" r="26"/>
+    <circle cx="53" cy="177" r="26"/><circle cx="177" cy="177" r="26"/><circle cx="301" cy="177" r="26"/>
+    <circle cx="53" cy="301" r="26"/><circle cx="177" cy="301" r="26"/>
+    <circle cx="53" cy="425" r="26"/>
+  </g>
+
+  <!-- Treatment effects, one colour for each number of periods since treatment. -->
+  <g fill="#9558B2">
+    <circle cx="425" cy="177" r="42"/><circle cx="301" cy="301" r="42"/><circle cx="177" cy="425" r="42"/>
+  </g>
+  <g fill="#389826">
+    <circle cx="425" cy="301" r="51"/><circle cx="301" cy="425" r="51"/>
+  </g>
+  <circle cx="425" cy="425" r="60" fill="#CB3C33"/>
+
+  <!-- Imputed untreated outcomes of the treated observations. -->
+  <g fill="#E4EAFB">
+    <circle cx="425" cy="177" r="26"/>
+    <circle cx="301" cy="301" r="26"/><circle cx="425" cy="301" r="26"/>
+    <circle cx="177" cy="425" r="26"/><circle cx="301" cy="425" r="26"/><circle cx="425" cy="425" r="26"/>
+  </g>
+</svg>

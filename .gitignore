@@ -1,0 +1,4 @@
+Manifest.toml
+*.log
+benchmark/data/
+.DS_Store
